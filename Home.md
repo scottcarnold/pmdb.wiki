@@ -8,6 +8,10 @@ PMDB is still a work in progress.  While functional, it is still under developme
 
 This project is not affiliated with the Internet Movie Database (IMDb) nor the Open Movie Database (OMDb).
 
+## Screenshots
+
+
+
 ## Core Technologies
 
 * Spring MVC and Spring Security:  First and foremost, PMDB is a Spring MVC web application using basic role based security, and utilizes JavaConfig for full configuration (no XML configuration files). I purposely chose not to use Spring Boot, despite Spring Boot being a hot and popular technology; Spring Boot has a lot of advanced auto-configuration built into it, but as this project was an educational and professional development project, I wanted more exposure to the application configuration than I would have gotten with Spring Boot.
