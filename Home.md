@@ -4,7 +4,7 @@ PMDB started as an educational project to refresh and refine some of my Java web
 
 From a user perspective, PMDB provides a way to create a lists of movies which can be tagged with any number of attributes.  Those lists can be searched, shared with other users, and associated and populated from movies listed on the Internet Movie Database (IMDb).  Theses lists can be imported and exported from and to MS Excel files, and if so desired, stored by PMDB on the Amazon Web Services (AWS) cloud.  Whether you are out, unsure if that movie on sale is already in your movie cabinet, or want a friend to be able to see what movies you have, the Personal Movie Database provides you web based mobile friendly access to your movies (assuming you keep it up to date).  
 
-PMDB is still a work in progress.  A production version of it is not available to the public, but private demonstrations can be arranged.
+PMDB is still a work in progress.  While functional, it is still under development and requires far more QA before opening it up to the public.  A production version of it is therefore not available to the public, but private demonstrations can be arranged.
 
 This project is not affiliated with the Internet Movie Database (IMDb) nor the Open Movie Database (OMDb).
 
