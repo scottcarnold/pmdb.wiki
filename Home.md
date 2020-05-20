@@ -17,7 +17,7 @@ IMDB Search page where you can find and add movies to your movie collection:
 ![pmdb-imdb-search](https://user-images.githubusercontent.com/33606130/82402756-d5843b80-9a22-11ea-8e1b-69ede3f4906c.png)
 
 Manage Collections page, where you can see what movie collections you have access to and share your collections with others:
-![pmdb-manage-collections](https://user-images.githubusercontent.com/33606130/82402777-e2a12a80-9a22-11ea-9620-fc6ee0d1c8bd.png)
+![pmdb-manage-collections](https://user-images.githubusercontent.com/33606130/82403188-da95ba80-9a23-11ea-8e78-93da28a6013a.png)
 
 ## Core Technologies
 
