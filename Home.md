@@ -19,14 +19,6 @@ IMDB Search page where you can find and add movies to your movie collection:
 Manage Collections page, where you can see what movie collections you have access to and share your collections with others:
 ![pmdb-manage-collections](https://user-images.githubusercontent.com/33606130/82403188-da95ba80-9a23-11ea-8e78-93da28a6013a.png)
 
-## Core Technologies
-
-* Spring MVC and Spring Security:  First and foremost, PMDB is a Spring MVC web application using basic role based security, and utilizes JavaConfig for full configuration (no XML configuration files). I purposely chose not to use Spring Boot, despite Spring Boot being a hot and popular technology; Spring Boot has a lot of advanced auto-configuration built into it, but as this project was an educational and professional development project, I wanted more exposure to the application configuration than I would have gotten with Spring Boot.
-* Thymeleaf: Thymeleaf is a modern Java template engine that helps keep code separated from design, allowing for better collaboration between application developers and front end designers.
-* Bootstrap with JQuery: While Thymeleaf handles getting data to the page and laying it out for the user, Bootstrap provides good modern styling of the content, while JQuery provides advanced scripting for dynamic content, AJAX calls, dialog boxes, and more.
-* Jersey for REST web services: This project wouldn't be complete without at least one web service. The IMDB RapidAPI web service has been integrated into PMDB to provide a way to search the IMDB and add movies to your movie collections by populating new entries with data from the IMDB.
-* Amazon Web Services (AWS): With the popularity of AWS right now, it seemed worthwhile to include AWS in some way into PMDB.  I therefore chose to provide the option for users to store their movie collections on the AWS cloud using AWS DynamoDB.
-
 ## What This Project Demonstrates
 
 * Integration of multiple popular frameworks and techniques into one functioning application (full stack)
