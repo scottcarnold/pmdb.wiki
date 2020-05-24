@@ -26,3 +26,38 @@ Manage Collections page, where you can see what movie collections you have acces
 * Bootstrap with JQuery: While Thymeleaf handles getting data to the page and laying it out for the user, Bootstrap provides good modern styling of the content, while JQuery provides advanced scripting for dynamic content, AJAX calls, dialog boxes, and more.
 * Jersey for REST web services: This project wouldn't be complete without at least one web service. The IMDB RapidAPI web service has been integrated into PMDB to provide a way to search the IMDB and add movies to your movie collections by populating new entries with data from the IMDB.
 * Amazon Web Services (AWS): With the popularity of AWS right now, it seemed worthwhile to include AWS in some way into PMDB.  I therefore chose to provide the option for users to store their movie collections on the AWS cloud using AWS DynamoDB.
+
+## What This Project Demonstrates
+
+* Integration of multiple popular frameworks and techniques into one functioning application (full stack)
+* Spring MVC
+* Spring security with role based authorization
+* i18n support (but not implementation)
+* configuration of view resolver with Thymeleaf
+* extension of Thymeleaf with dialects to support Thymeleaf hierarchical layout and spring security enhancements
+* configuration of message converter to support JSON reponses for AJAX requests with Jackson
+* configuration for document uploads
+* integration of AWS DynamoDB using spring-data-dynamodb for JPA-style repositories
+* utilization of JNDI for data source retrieval
+* integration of transaction manager for database transactions
+* utilization of PropertySourcesPlaceholderConfigurer for resolving properties
+* integration of Bootstrap and other front end styling and scripting for the user interface.
+* Spring forms validation
+* Web application configuration through JavaConfig
+* Utilization of Java 8+ techniques including lambda expressions and streams API (Newly added; yes, if you look back at earlier code, I was lazy and fell back on old habits and did not have this included from the beginning, even though I probably should have.  This has been rectified.  Yell at me if you think I'm missing anything.)
+* Utilization of REST web services client with Jersey
+
+## What This Project Does Not Demonstrate...Yet...
+
+* Testing and code coverage:  The rapid development of a functioning prototype application required foregoing implementing comprehensive tests early on.  Now that the prototype is complete, unit and integration tests are under development and will be part of any further added features moving forward.
+* i18n implementation:  While the application has the necessary configuration for internationalization, it does not yet have the implementation.  Actual implementation is on the todo list.
+* Providing REST web services to other clients.  I'm not sure this application has any need to provide web services to other clients, but it would be a nice feature to add, and I'm considering it.
+* Spring domain object security.  The movie collections sharing of this application currently handles collection sharing within the service layer, but is an ideal candidate to integrate Spring domain object security, and it's on the todo list.
+* Microservices?  Microservices are of growing interest in the software industry. As such, I'm toying with the idea of turning the JDBC backend into some kind of microservices architecture using Spring Boot, even though this particular application does not warrant it.  Thoughts?  Good idea?  Bad idea?
+* Continuous Integration.  For now, it's just a demonstration of an application, not of the full development experience.  However, I may add this assuming I identify appropriate places to do this in a public environment.
+
+## What This Project Does Not Demonstrate
+
+* Apache POI.  Yes, this project does use Apache POI, but it was included to make the application more useful to the end user, not in an attempt to demonstrate anything by it.
+* Spring Boot. (Unless I do the microservices thing.)  I intentionally did not want some of the auto-configuration that comes with Spring Boot while I was developing this application.  That should not lead to any presumption that I do not find Spring Boot important or that I have no knowledge or experience with it.
+* JavaScript frameworks like Angular, Vue, and React.  It wasn't the focus of the project.  But if you would like to see this in one of my projects, please feel free to make a request.
