@@ -1,10 +1,10 @@
 # PMDB - Personal Movie Database
 
-PMDB started as an educational project to refresh and refine some of my Java web developer skills while on furlough due to the COVID-19 crisis.  When in the enterprise big-business world, you often end up spending a lot of time on business needs, and not a lot of time on core Java technologies.  This period of time serves an an opportunity to focus more on core Java technology skills and becoming more familiar with popular frameworks I might not get to work on while on the job.
+PMDB started as an educational project to refresh and refine some of my Java web developer skills while on furlough due to the COVID-19 crisis.  When in the enterprise big-business world, you often end up spending a lot of time on business needs, and not as much time on core Java technologies of interest.  This period of time serves an an opportunity to focus more on core Java technology skills and working with frameworks I might not get to work on while on the job.
 
 From a user perspective, PMDB provides a way to create a lists of movies which can be tagged with any number of attributes.  Those lists can be searched, shared with other users, and associated and populated from movies listed on the Internet Movie Database (IMDb).  Theses lists can be imported and exported from and to MS Excel files, and if so desired, stored by PMDB on the Amazon Web Services (AWS) cloud.  Whether you are out, unsure if that movie on sale is already in your movie cabinet, or want a friend to be able to see what movies you have, the Personal Movie Database provides you web based mobile friendly access to your movies (assuming you keep it up to date).  
 
-PMDB is still a work in progress.  While functional, it is still under development and requires far more QA before opening it up to the public.  A production version of it is therefore not available to the public, but private demonstrations can be arranged.
+PMDB is still a work in progress.  While functional, it is still under development and is still missing some elements that a fully professional project should have.  Check out the project page to see what features are still in the works, or to add new issues or features you think the project needs.
 
 This project is not affiliated with the Internet Movie Database (IMDb) nor the Open Movie Database (OMDb).
 
@@ -53,3 +53,7 @@ Manage Collections page, where you can see what movie collections you have acces
 * Apache POI.  Yes, this project does use Apache POI, but it was included to make the application more useful to the end user, not in an attempt to demonstrate anything by it.
 * Spring Boot. (Unless I do the microservices thing.)  I intentionally did not want some of the auto-configuration that comes with Spring Boot while I was developing this application.  That should not lead to any presumption that I do not find Spring Boot important or that I have no knowledge or experience with it.
 * JavaScript frameworks like Angular, Vue, and React.  It wasn't the focus of the project.  But if you would like to see this in one of my projects, please feel free to make a request.
+
+## The Test Backend
+
+If you are curious what I am running this application on, I am currently utilizing the Payara 5 application server, which is based on Glassfish, with a MySQL database.  The data source and connection pool are configured through Payara, and I currently run the application using a self-signed certificate.
