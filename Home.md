@@ -56,4 +56,4 @@ Manage Collections page, where you can see what movie collections you have acces
 
 ## The Test Backend
 
-If you are curious what I am running this application on, I am currently utilizing the Payara 5 application server, which is based on Glassfish, with a MySQL database.  The data source and connection pool are configured through Payara, and I currently run the application using a self-signed certificate.
+If you are curious what I am running this application on, I am currently utilizing the Payara 5 application server, which is based on Glassfish, with a MySQL database.  The data source and connection pool are configured through Payara, and I currently run the application using a self-signed certificate.  For AWS cloud storage, I currently use a free-tier AWS account on a test profile set up with a limited privilege user that is utilized by the application.
