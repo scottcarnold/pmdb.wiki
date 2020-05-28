@@ -41,7 +41,6 @@ Manage Collections page, where you can see what movie collections you have acces
 
 ## What This Project Does Not Demonstrate...Yet...
 
-* Testing and code coverage:  The rapid development of a functioning prototype application required foregoing implementing comprehensive tests early on.  Now that the prototype is complete, unit and integration tests are under development and will be part of any further added features moving forward.
 * i18n implementation:  While the application has the necessary configuration for internationalization, it does not yet have the implementation.  Actual implementation is on the todo list.
 * Providing REST web services to other clients.  I'm not sure this application has any need to provide web services to other clients, but it would be a nice feature to add, and I'm considering it.
 * Spring domain object security.  The movie collections sharing of this application currently handles collection sharing within the service layer, but is an ideal candidate to integrate Spring domain object security, and it's on the todo list.
