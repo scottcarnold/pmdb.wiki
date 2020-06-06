@@ -8,6 +8,11 @@ PMDB is still a work in progress.  While functional, it is still under developme
 
 This project is not affiliated with the Internet Movie Database (IMDb) nor the Open Movie Database (OMDb).
 
+## JavaDocs and Reports
+
+JavaDocs, reports, and other site information documentation is available at:
+https://scottcarnold.github.io/pmdb/
+
 ## Screenshots
 
 Home page where you can view, sort, and search one of your movie collections:
