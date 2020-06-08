@@ -32,7 +32,7 @@ Manage Collections page, where you can see what movie collections you have acces
 * i18n support (but not implementation)
 * configuration of view resolver with Thymeleaf
 * extension of Thymeleaf with dialects to support Thymeleaf hierarchical layout and spring security enhancements
-* configuration of message converter to support JSON reponses for AJAX requests with Jackson
+* configuration of message converter to support JSON responses for AJAX requests with Jackson
 * configuration for document uploads
 * integration of AWS DynamoDB using spring-data-dynamodb for JPA-style repositories
 * utilization of JNDI for data source retrieval
@@ -46,16 +46,14 @@ Manage Collections page, where you can see what movie collections you have acces
 
 ## What This Project Does Not Demonstrate...Yet...
 
-* i18n implementation:  While the application has the necessary configuration for internationalization, it does not yet have the implementation.  Actual implementation is on the todo list.
-* Providing REST web services to other clients.  I'm not sure this application has any need to provide web services to other clients, but it would be a nice feature to add, and I'm considering it.
-* Spring domain object security.  The movie collections sharing of this application currently handles collection sharing within the service layer, but is an ideal candidate to integrate Spring domain object security, and it's on the todo list.
-* Microservices?  Microservices are of growing interest in the software industry. As such, I'm toying with the idea of turning the JDBC backend into some kind of microservices architecture using Spring Boot, even though this particular application does not warrant it.  Thoughts?  Good idea?  Bad idea?
-* Continuous Integration.  For now, it's just a demonstration of an application, not of the full development experience.  However, I may add this assuming I identify appropriate places to do this in a public environment.
+* i18n implementation:  While the application has the necessary configuration for internationalization, it does not yet have the implementation.
+* Spring domain object security.  The movie collections sharing of this application currently handles collection sharing within the service layer, but is an ideal candidate to integrate Spring domain object security.
+* Continuous Integration.  For now, it's just a demonstration of an application, not of the full development experience.  I'm considering expanding this project for full CI/CD over the next few weeks.
 
 ## What This Project Does Not Demonstrate
 
 * Apache POI.  Yes, this project does use Apache POI, but it was included to make the application more useful to the end user, not in an attempt to demonstrate anything by it.
-* Spring Boot. (Unless I do the microservices thing.)  I intentionally did not want some of the auto-configuration that comes with Spring Boot while I was developing this application.  That should not lead to any presumption that I do not find Spring Boot important or that I have no knowledge or experience with it.
+* Spring Boot.  I intentionally did not want some of the auto-configuration that comes with Spring Boot while I was developing this application.  I wanted to experience the majority of the configuration and application server setup. Spring Boot would be a fine choice otherwise, especially if containerizing an application and/or developing microservices.
 * JavaScript frameworks like Angular, Vue, and React.  It wasn't the focus of the project.  But if you would like to see this in one of my projects, please feel free to make a request.
 
 ## The Test Backend
