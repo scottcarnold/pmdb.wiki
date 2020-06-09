@@ -8,7 +8,10 @@ PMDB is still a work in progress.  While functional, it is still under developme
 
 This project is not affiliated with the Internet Movie Database (IMDb) nor the Open Movie Database (OMDb).
 
-## JavaDocs and Reports
+## CI, JavaDocs and Reports
+
+CI available at:
+https://travis-ci.com/github/scottcarnold/pmdb
 
 JavaDocs, reports, and other site information documentation is available at:
 https://scottcarnold.github.io/pmdb/
