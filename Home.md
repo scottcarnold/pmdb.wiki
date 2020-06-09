@@ -44,7 +44,7 @@ Manage Collections page, where you can see what movie collections you have acces
 * integration of Bootstrap and other front end styling and scripting for the user interface.
 * Spring forms validation
 * Web application configuration through JavaConfig
-* Utilization of Java 8+ techniques including lambda expressions and streams API (Newly added; yes, if you look back at earlier code, I was lazy and fell back on old habits and did not have this included from the beginning, even though I probably should have.  This has been rectified.  Yell at me if you think I'm missing anything.)
+* Utilization of Java 8+ techniques including lambda expressions and streams API
 * Utilization of REST web services client with Jersey
 * Continuous Integration with Travis (https://travis-ci.com/github/scottcarnold/pmdb).  This may be further expanded, but the initial setup is complete.
 
