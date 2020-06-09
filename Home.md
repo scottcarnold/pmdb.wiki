@@ -10,7 +10,7 @@ This project is not affiliated with the Internet Movie Database (IMDb) nor the O
 
 ## CI, JavaDocs and Reports
 
-CI available at:
+CI through:
 https://travis-ci.com/github/scottcarnold/pmdb
 
 JavaDocs, reports, and other site information documentation is available at:
