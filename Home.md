@@ -43,12 +43,12 @@ Manage Collections page, where you can see what movie collections you have acces
 * Web application configuration through JavaConfig
 * Utilization of Java 8+ techniques including lambda expressions and streams API (Newly added; yes, if you look back at earlier code, I was lazy and fell back on old habits and did not have this included from the beginning, even though I probably should have.  This has been rectified.  Yell at me if you think I'm missing anything.)
 * Utilization of REST web services client with Jersey
+* Continuous Integration with Travis (https://travis-ci.com/github/scottcarnold/pmdb).  This may be further expanded, but the initial setup is complete.
 
 ## What This Project Does Not Demonstrate...Yet...
 
 * i18n implementation:  While the application has the necessary configuration for internationalization, it does not yet have the implementation.
 * Spring domain object security.  The movie collections sharing of this application currently handles collection sharing within the service layer, but is an ideal candidate to integrate Spring domain object security.
-* Continuous Integration.  For now, it's just a demonstration of an application, not of the full development experience.  I'm considering expanding this project for full CI/CD over the next few weeks.
 
 ## What This Project Does Not Demonstrate
 
