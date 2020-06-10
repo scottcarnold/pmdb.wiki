@@ -15,3 +15,7 @@ An internal issue with Payara and stax2 cause issues when using jackson.  This n
 ## TLS Connection Failure with Oracle JDK 8u191 (Payara GitHub issue 3284)
 
 A separate issue relating to a TLS failure necessitated another minor Java version change from 8u191 to 8u181.  At this point, most of the problems encountered are in one way or another linked to Payara, so moving to a different application server will be considered in the future.  For now, the application is stable with Payara 5.183 and OracleJDK 8u181. 
+
+## Travis CI JDK
+
+A notable deficiency of this setup in combination with the use of Travis CI is that OracleJDK 8 cannot be used with Travis CI, and even if it could, it is unlikely the specific version 8u181 could be selected.  For now, Travis CI is setup to build the war with OpenJDK 8.  Presumably, this should work fine on any application server, at least until it doesn't (as is the case with Payara running on Windows 7).  
