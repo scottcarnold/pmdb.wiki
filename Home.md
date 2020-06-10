@@ -13,6 +13,9 @@ This project is not affiliated with the Internet Movie Database (IMDb) nor the O
 CI through:
 https://travis-ci.com/github/scottcarnold/pmdb
 
+Build repository:
+https://packagecloud.io/scottcarnold/pmdb
+
 JavaDocs, reports, and other site information documentation is available at:
 https://scottcarnold.github.io/pmdb/
 
