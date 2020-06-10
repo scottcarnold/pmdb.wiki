@@ -63,3 +63,9 @@ Manage Collections page, where you can see what movie collections you have acces
 ## The Test Backend
 
 The Test environment currently utilizes a Payara 5 application server and a MySQL database.  The data source and connection pool are configured through Payara, and SSL is configured with a self-signed certificate.  AWS cloud storage utilizes a free-tier AWS account on a test profile set up with a limited privilege user.
+
+Environments should be configured with 2 system properties to define what the name of the environment is and where the properties file for it is:
+* pmdb.environment -- set to name for the environment (e.g. dev or test)
+* pmdb.properties.location -- set to the location of the external properties file; include path separator at end
+
+An example properties file is included in the root of the project.
