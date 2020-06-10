@@ -10,7 +10,7 @@ Payara was chosen as the primary application server to run the application.  The
 
 ## Payara stax2 Issue (Payara GitHub issue 4060)
 
-An internal issue with Payara and stax2 cause issues when using jackson.  This necessitated either finding a different application server or downgrading Payara to an earlier version.  For the time being, the Payara version was downgraded to 5.183.  This further limited the Java version.  Java version was set for Oracle JDK 8u191.
+An internal issue with Payara and stax2 cause issues when using jackson.  This necessitated either finding a different application server, implementing a workaround, or downgrading Payara to an earlier version.  For the time being, the Payara version was downgraded to 5.183.  This further limited the Java version.  Java version was set for Oracle JDK 8u191.
 
 ## TLS Connection Failure with Oracle JDK 8u191 (Payara GitHub issue 3284)
 
