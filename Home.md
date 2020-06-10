@@ -17,6 +17,8 @@ https://packagecloud.io/scottcarnold/pmdb
 JavaDocs, reports, and other site information:
 https://scottcarnold.github.io/pmdb/
 
+Compatibility Issues of Interest: [[Compatibility-Issues]]
+
 ## Screenshots
 
 Home page where you can view, sort, and search one of your movie collections:
