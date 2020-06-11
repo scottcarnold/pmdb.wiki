@@ -23,3 +23,9 @@ The spring-data-dynamodb component of the project provides Spring JPA repository
 ## Travis CI JDK
 
 A notable deficiency of this setup in combination with the use of Travis CI is that OracleJDK 8 cannot be used with Travis CI, and even if it could, it is unlikely the specific version 8u181 could be selected.  For now, Travis CI is setup to build the war with OpenJDK 8.  Presumably, this should work fine on any application server, at least until it doesn't (the issues on this page serving as an example of various conflicts one can encounter).
+
+## Acceptable Limits
+
+It is a good idea to have a plan as to what range of technology versions are acceptable for a project. Using technologies that are too old can have serious impacts due to obsolescence, lack of support, and increasing difficulty of upgrading over time.  Using brand new technologies comes with it's own challenges related to integration and immaturity. 
+
+For this project, and I think as a general rule, it is good to err on the side of the new.  For this project, I initially started with Java 14, the newest at the time.  But there were no features or needs beyond Java 8 for this project (Java 8 being the lower limit for streams and lambda expression), and ultimately I settled on Java 8 due to the various integration challenges noted above.  I will likely upgrade it in the future, but first decisions need to be made on how the various challenges should be addressed, and what level of effort is acceptable for them.  Sometimes, simply waiting for vendors to fix certain bugs is the most efficient solution to upgrade challenges. Other times, workarounds may need to be implemented or entirely different products selected.
