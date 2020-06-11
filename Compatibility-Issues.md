@@ -22,4 +22,4 @@ The spring-data-dynamodb component of the project provides Spring JPA repository
 
 ## Travis CI JDK
 
-A notable deficiency of this setup in combination with the use of Travis CI is that OracleJDK 8 cannot be used with Travis CI, and even if it could, it is unlikely the specific version 8u181 could be selected.  For now, Travis CI is setup to build the war with OpenJDK 8.  Presumably, this should work fine on any application server, at least until it doesn't (the issues on this page serving as an example).
+A notable deficiency of this setup in combination with the use of Travis CI is that OracleJDK 8 cannot be used with Travis CI, and even if it could, it is unlikely the specific version 8u181 could be selected.  For now, Travis CI is setup to build the war with OpenJDK 8.  Presumably, this should work fine on any application server, at least until it doesn't (the issues on this page serving as an example of various conflicts one can encounter).
