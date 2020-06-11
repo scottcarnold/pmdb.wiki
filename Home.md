@@ -22,7 +22,7 @@ Compatibility Issues of Interest: [[Compatibility-Issues]]
 ## Screenshots
 
 Home page where you can view, sort, and search one of your movie collections:
-![pmdb-movie-list](https://user-images.githubusercontent.com/33606130/82614157-bd303000-9b8c-11ea-8477-7618da611bf9.png)
+![pmdb-movie-list](https://user-images.githubusercontent.com/33606130/84412195-80c48280-abd4-11ea-9eda-c3d92f4ec66f.png)
 
 IMDB Search page where you can find and add movies to your movie collection:
 ![pmdb-imdb-search](https://user-images.githubusercontent.com/33606130/82402756-d5843b80-9a22-11ea-8e1b-69ede3f4906c.png)
