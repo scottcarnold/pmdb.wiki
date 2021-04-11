@@ -14,7 +14,7 @@ An internal issue with Payara and stax2 cause issues when using jackson.  This n
 
 ## TLS Connection Failure with Oracle JDK 8u191 (Payara GitHub issue 3284)
 
-A separate issue relating to a TLS failure necessitated another minor Java version change from 8u191 to 8u181.  At this point, most of the problems encountered are in one way or another linked to Payara, so moving to a different application server will be considered in the future.  For now, the application is stable with Payara 5.183 and OracleJDK 8u181. 
+A separate issue relating to a TLS failure necessitated another minor Java version change from 8u191 to 8u181.  At this point, most of the problems encountered are in one way or another linked to Payara, so moving to a different application server will be considered in the future.  For now, the application is stable with Payara 5.183 and OracleJDK 8u181. _(Update: I now run the Spring MVC version of PMDB on a WebLogic server, so issues related to Payara no longer apply.)_
 
 ## JPA Repositories for DynamoDB
 
