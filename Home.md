@@ -8,7 +8,7 @@ This project is not affiliated with the Internet Movie Database (IMDb) nor the O
 
 ## PMDB Architecture Versions
 
-There will soon be two versions of the PMDB application.  To the user, both versions provide the same basic functionality with the same back end data.  The difference is in the architecture of the application.  The initial version of the application, as described throughout this document, is a strictly Spring MVC architecture.  The other version that will exist will break the application into separate front end and back end components, with the front end using Angular and the back end using either a single Spring REST services application or Spring microservices.  See the page on the Angular companion project for more details of that version.
+There will soon be two versions of the PMDB application (with a third in planning).  To the user, all versions provide the same basic functionality with the same back end data.  The difference is in the architecture of the application.  The initial version of the application, as described throughout this document, is a strictly Spring MVC architecture.  The second version will utilize a Single Page Application (SPA) built with Angular with back end services provided by REST services written with Spring Boot.  The third and final planned version will reuse the front-end UI from the second, but will break the back end services into containerized microservices with Spring Cloud and Spring Boot.
 
 ## CI, JavaDocs and Reports
 
