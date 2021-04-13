@@ -1,6 +1,6 @@
 # Project Summary
 
-As a precursor to the Microservices Companion Project, and to begin the process of separating front-end and back-end, I will be developing a new version of the PMDB application as a Single Page Application (SPA) with Angular.  I considering fully separating the front-end and back-end into separate components with a gateway, but decided to push full separation back to the microservices project in order to focus more exclusively on the front-end Angular UI for this project.
+As a precursor to the Microservices Companion Project, and to begin the process of separating front-end and back-end, I will be developing a new version of the PMDB application as a Single Page Application (SPA) with Angular.  I considered fully separating the front-end and back-end into separate components with a gateway, but decided to push full separation back to the microservices project in order to focus more exclusively on the front-end Angular UI for this project.
 
 The Angular UI will be wrapped in a war with the back end services and will use Spring Boot.  The back end services will be changed into REST services using Spring.
 
