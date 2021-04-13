@@ -63,8 +63,8 @@ Manage Collections page, where you can see what movie collections you have acces
 ## What This Project Does Not Demonstrate
 
 * Apache POI.  Yes, this project does use Apache POI, but it was included to make the application more useful to the end user, not in an attempt to demonstrate anything by it.
-* Spring Boot.  I intentionally did not want some of the auto-configuration that comes with Spring Boot while I was developing this application.  I wanted to experience the majority of the configuration and application server setup. Spring Boot would be a fine choice otherwise, especially if containerizing an application and/or developing microservices.
-* JavaScript frameworks like Angular, Vue, and React.  It wasn't the focus of the project.  But if you would like to see this in one of my projects, please feel free to make a request.
+* Spring Boot.  I intentionally did not want some of the auto-configuration that comes with Spring Boot while I was developing the first version of this application.  I wanted to experience the majority of the configuration and application server setup. Spring Boot would be a fine choice otherwise, especially if containerizing an application and/or developing microservices.  Spring Boot will be used in the second and third versions of the PMDB architecture.
+* JavaScript frameworks like Angular, Vue, and React.  It wasn't the focus of the Spring MVC version of the project.  Look to the second and third versions of the PMDB architecture to see an Angular front end to PMDB.
 
 ## The Test Backend
 
